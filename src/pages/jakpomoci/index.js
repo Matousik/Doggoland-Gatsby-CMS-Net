@@ -6,6 +6,7 @@ import { faBoxOpen } from '@fortawesome/free-solid-svg-icons';
 import { faGavel } from '@fortawesome/free-solid-svg-icons';
 import { faShareNodes } from '@fortawesome/free-solid-svg-icons';
 import falco from "../../img/illustrations/falco.svg";
+import qr from "../../img/qr-kod-bankovni-ucet.png";
 
 export default class SlevyIndexPage extends React.Component {
   render() {
@@ -21,6 +22,7 @@ export default class SlevyIndexPage extends React.Component {
               <h3 className="has-text-centered">FINANČNÍ DARY</h3>
               <FontAwesomeIcon icon={faPiggyBank} className="jak-pomoci-icon" />
               <p className="has-text-centered">Zasláním finančního daru na náš transparentní účet č. 2302170901/2010, tento účet slouží výhradně k zaplacení veteriny, krmení, a dalších potřeb pro pejsky.</p>
+              <img src={qr} alt="QR kód pro platbu na transparentní účet 2302170901/2010" className="jak-pomoci-qr" />
             </div>
             <div className="jak-pomoci-card">
               <h3 className="has-text-centered">MATERIÁLNÍ POMOC</h3>
