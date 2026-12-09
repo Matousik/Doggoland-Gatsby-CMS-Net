@@ -30,6 +30,9 @@ export const IndexPageTemplate = ({
           <p className="text-max-width-margining has-text-centered">V naší péči pejskové projdou kompletním veterinárním vyšetřením, řádnou socializací (návštěvy města, auto, rodinné oslavy) a základním výcvikem tak, aby do domova odcházeli jako bezpečně ovladatelní, spokojení a vyrovnaní psí parťáci. Více o naší práci a o tom, jak to u nás chodí, najdete v záložce <Link to="/jaktounaschodi">Jak to u nás chodí</Link>.</p>
         </div>
       </section>
+      <div>
+        <BankAccountQRCode />
+      </div>
       <section className="section">
         <p className="line-before-text">Aktuality</p>
         <div className="container">
@@ -37,9 +40,6 @@ export const IndexPageTemplate = ({
           <NewsFeed limit={3} />
         </div>
       </section>
-      <div>
-        <BankAccountQRCode />
-      </div>
       <section className="section adopce-roll-section-container">
         <p className="line-before-text">Adopce</p>
         <h2 className="has-text-centered">Zvířátka k adopci</h2>
