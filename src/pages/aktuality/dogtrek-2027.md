@@ -1,6 +1,6 @@
 ---
 title: Dogtrek 2027
-image: /img/screenshot-2026-12-09-at-20.41.10.png
+image: /img/screenshot-2026-12-09-at-20.55.00.png
 date: 2026-12-09T19:38:43.787Z
 templateKey: aktuality
 ---
